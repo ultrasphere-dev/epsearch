@@ -28,6 +28,7 @@ dependencies = [
   "colormap-complex>=0.2",
   "matplotlib-multicolored-line>=0.3",
   "networkx>=3.4.2",
+  "numba>=0.60",
   "seaborn>=0.13.2",
   "ss-hankel>=1",
 ]
